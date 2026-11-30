@@ -2,7 +2,7 @@
 
 [Ruckig](https://github.com/pantor/ruckig) is a widely used open-source library for real-time, jerk-limited trajectory generation for robots and machines (MIT license). This repository ports it to **QNX SDP 8.0**: two small build fixes, CMake toolchain files for QNX x86_64 and aarch64le, scripts that build it with the QNX toolchain and run its full test suite on a QNX 8.0 target, and the measured results.
 
-Upstream pull request with the fix: [pantor/ruckig#274](https://github.com/pantor/ruckig/pull/274)
+**Merged upstream:** the fix was merged into Ruckig main on Nov 30, 2026 ([pantor/ruckig#274](https://github.com/pantor/ruckig/pull/274)). Ruckig builds after that commit include it, so the patch in this repo is only needed for older versions.
 
 Built for the QNX Global Hackathon 2026 (Open-Source Contribution & Ports).
 
